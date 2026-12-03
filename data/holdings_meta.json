@@ -1,11 +1,100 @@
 {
   "sourceUrl": "https://www.ftportfolios.com/Retail/Etf/EtfHoldings.aspx?Ticker=XPND",
-  "syncedAt": "2026-12-02T08:48:49.280833+00:00",
-  "asOf": "2026-11-30",
+  "syncedAt": "2026-12-03T11:20:17.849434+00:00",
+  "asOf": "2026-12-02",
   "equityCount": 50,
   "previousCount": 50,
-  "added": [],
-  "removed": [],
-  "weightChanges": [],
-  "rebalanceDetected": false
+  "added": [
+    "ADI",
+    "AFRM",
+    "AMD",
+    "CDW",
+    "CRWD",
+    "CTSH",
+    "DIS",
+    "OMC",
+    "P",
+    "PYPL",
+    "ROP",
+    "TDY",
+    "WMG"
+  ],
+  "removed": [
+    "CDNS",
+    "CRM",
+    "DDOG",
+    "GOOGL",
+    "GWRE",
+    "MKSI",
+    "MPWR",
+    "MRVL",
+    "MSFT",
+    "NOW",
+    "ON",
+    "QCOM",
+    "SNX"
+  ],
+  "weightChanges": [
+    {
+      "ticker": "AAPL",
+      "from": 5.59,
+      "to": 4.35,
+      "delta": -1.24
+    },
+    {
+      "ticker": "V",
+      "from": 5.66,
+      "to": 4.43,
+      "delta": -1.23
+    },
+    {
+      "ticker": "MA",
+      "from": 5.64,
+      "to": 4.44,
+      "delta": -1.2
+    },
+    {
+      "ticker": "LRCX",
+      "from": 3.29,
+      "to": 4.36,
+      "delta": 1.07
+    },
+    {
+      "ticker": "PANW",
+      "from": 5.29,
+      "to": 4.39,
+      "delta": -0.9
+    },
+    {
+      "ticker": "NVDA",
+      "from": 3.46,
+      "to": 4.36,
+      "delta": 0.9
+    },
+    {
+      "ticker": "AMAT",
+      "from": 3.62,
+      "to": 4.38,
+      "delta": 0.76
+    },
+    {
+      "ticker": "ADSK",
+      "from": 0.26,
+      "to": 0.9,
+      "delta": 0.64
+    },
+    {
+      "ticker": "KEYS",
+      "from": 0.25,
+      "to": 0.89,
+      "delta": 0.64
+    },
+    {
+      "ticker": "ANET",
+      "from": 3.79,
+      "to": 4.41,
+      "delta": 0.62
+    }
+  ],
+  "rebalanceDetected": true
 }
