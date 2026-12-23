@@ -1,21 +1,21 @@
 {
   "mode": "static",
-  "generatedAt": "2026-12-23T14:47:33.831509+00:00",
+  "generatedAt": "2026-12-23T20:35:03.330605+00:00",
   "company_count": 48,
-  "headline_count": 468,
-  "negative_total": 33,
+  "headline_count": 457,
+  "negative_total": 26,
   "severe_total": 0,
-  "builtAt": "2026-12-23T14:47:33.846778+00:00",
+  "builtAt": "2026-12-23T20:35:03.350993+00:00",
   "basePath": "/xpnd-drudge/",
   "holdingsAsOf": "2026-12-22",
-  "holdingsSyncedAt": "2026-12-23T14:47:29.887348+00:00",
+  "holdingsSyncedAt": "2026-12-23T20:34:58.645716+00:00",
   "rebalanceDetected": true,
   "holdingsAdded": [
     "ADI",
     "WMG"
   ],
   "holdingsRemoved": [],
-  "missingNews": 0,
+  "missingNews": 1,
   "quoteCoverage": 1.0,
-  "quotesAsOf": "2026-12-23T14:47:33.831297+00:00"
+  "quotesAsOf": "2026-12-23T20:35:03.330406+00:00"
 }
