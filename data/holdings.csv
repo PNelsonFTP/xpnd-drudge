@@ -1,56 +1,56 @@
 ticker,company_name,cusip,classification,weighting,active
-CSCO,Cisco Systems Inc.,17275R102,Communications Equipment,5.55,true
-AVGO,Broadcom Inc.,11135F101,Semiconductors & Semiconductor Equipment,5.11,true
-PLTR,Palantir Technologies Inc.,69608A108,Software,5.09,true
-PANW,Palo Alto Networks Inc.,697435105,Software,5.06,true
-AMD,Advanced Micro Devices Inc.,007903107,Semiconductors & Semiconductor Equipment,4.89,true
-ANET,Arista Networks Inc.,040413205,Communications Equipment,4.83,true
-CRWD,CrowdStrike Holdings Inc.,22788C105,Software,4.38,true
-TXN,Texas Instruments Incorporated,882508104,Semiconductors & Semiconductor Equipment,4.36,true
-NFLX,Netflix Inc.,64110L106,Entertainment,4.24,true
-V,Visa Inc.,92826C839,Financial Services,4.18,true
-MA,Mastercard Incorporated,57636Q104,Financial Services,4.11,true
-AAPL,Apple Inc.,037833100,"Technology Hardware, Storage & Peripherals",4.00,true
-AMAT,Applied Materials Inc.,038222105,Semiconductors & Semiconductor Equipment,3.97,true
-LRCX,Lam Research Corporation,512807306,Semiconductors & Semiconductor Equipment,3.96,true
-NVDA,NVIDIA Corporation,67066G104,Semiconductors & Semiconductor Equipment,3.84,true
-DIS,The Walt Disney Company,254687106,Entertainment,3.70,true
-APH,Amphenol Corporation,032095101,"Electronic Equipment, Instruments & Components",3.24,true
-KLAC,KLA Corporation,482480100,Semiconductors & Semiconductor Equipment,3.18,true
-APP,Applovin Corp.,03831W108,Media,2.73,true
-FTNT,Fortinet Inc.,34959E109,Software,2.38,true
-GLW,Corning Incorporated,219350105,"Electronic Equipment, Instruments & Components",1.58,true
-MSI,Motorola Solutions Inc.,620076307,Communications Equipment,1.53,true
-ADBE,Adobe Incorporated,00724F101,Software,1.31,true
-HPE,Hewlett Packard Enterprise Company,42824C109,"Technology Hardware, Storage & Peripherals",1.06,true
-KEYS,Keysight Technologies Inc.,49338L103,"Electronic Equipment, Instruments & Components",0.93,true
-PYPL,PayPal Holdings Inc.,70450Y103,Financial Services,0.76,true
-ADSK,Autodesk Inc.,052769106,Software,0.74,true
-ROP,Roper Technologies Inc.,776696106,Software,0.74,true
+CSCO,Cisco Systems Inc.,17275R102,Communications Equipment,5.61,true
+PLTR,Palantir Technologies Inc.,69608A108,Software,5.15,true
+PANW,Palo Alto Networks Inc.,697435105,Software,5.14,true
+AVGO,Broadcom Inc.,11135F101,Semiconductors & Semiconductor Equipment,5.05,true
+ANET,Arista Networks Inc.,040413205,Communications Equipment,4.82,true
+AMD,Advanced Micro Devices Inc.,007903107,Semiconductors & Semiconductor Equipment,4.68,true
+CRWD,CrowdStrike Holdings Inc.,22788C105,Software,4.40,true
+NFLX,Netflix Inc.,64110L106,Entertainment,4.32,true
+TXN,Texas Instruments Incorporated,882508104,Semiconductors & Semiconductor Equipment,4.32,true
+V,Visa Inc.,92826C839,Financial Services,4.31,true
+MA,Mastercard Incorporated,57636Q104,Financial Services,4.25,true
+AAPL,Apple Inc.,037833100,"Technology Hardware, Storage & Peripherals",4.06,true
+AMAT,Applied Materials Inc.,038222105,Semiconductors & Semiconductor Equipment,3.81,true
+DIS,The Walt Disney Company,254687106,Entertainment,3.80,true
+LRCX,Lam Research Corporation,512807306,Semiconductors & Semiconductor Equipment,3.79,true
+NVDA,NVIDIA Corporation,67066G104,Semiconductors & Semiconductor Equipment,3.72,true
+APH,Amphenol Corporation,032095101,"Electronic Equipment, Instruments & Components",3.22,true
+KLAC,KLA Corporation,482480100,Semiconductors & Semiconductor Equipment,3.04,true
+APP,Applovin Corp.,03831W108,Media,2.78,true
+FTNT,Fortinet Inc.,34959E109,Software,2.44,true
+MSI,Motorola Solutions Inc.,620076307,Communications Equipment,1.58,true
+GLW,Corning Incorporated,219350105,"Electronic Equipment, Instruments & Components",1.55,true
+ADBE,Adobe Incorporated,00724F101,Software,1.35,true
+HPE,Hewlett Packard Enterprise Company,42824C109,"Technology Hardware, Storage & Peripherals",1.08,true
+KEYS,Keysight Technologies Inc.,49338L103,"Electronic Equipment, Instruments & Components",0.90,true
+PYPL,PayPal Holdings Inc.,70450Y103,Financial Services,0.78,true
+ADSK,Autodesk Inc.,052769106,Software,0.77,true
+ROP,Roper Technologies Inc.,776696106,Software,0.76,true
 FFIV,F5 Inc.,315616102,Software,0.32,true
 P,Everpure Inc.,74624M102,"Technology Hardware, Storage & Peripherals",0.30,true
-JBL,Jabil Inc.,466313103,"Electronic Equipment, Instruments & Components",0.29,true
-UI,Ubiquiti Inc.,90353W103,Communications Equipment,0.28,true
+UI,Ubiquiti Inc.,90353W103,Communications Equipment,0.29,true
+JBL,Jabil Inc.,466313103,"Electronic Equipment, Instruments & Components",0.28,true
+NTAP,NetApp Inc.,64110D104,"Technology Hardware, Storage & Peripherals",0.28,true
 MTSI,MACOM Technology Solutions Holdings Inc.,55405Y100,Semiconductors & Semiconductor Equipment,0.27,true
-NTAP,NetApp Inc.,64110D104,"Technology Hardware, Storage & Peripherals",0.27,true
 AFRM,Affirm Holdings Inc.,00827B106,Financial Services,0.25,true
 CDW,CDW Corporation,12514G108,"Electronic Equipment, Instruments & Components",0.25,true
-ENTG,Entegris Inc.,29362U104,Semiconductors & Semiconductor Equipment,0.25,true
 GEN,Gen Digital Inc.,668771108,Software,0.25,true
-CIEN,Ciena Corporation,171779309,Communications Equipment,0.24,true
+CPAY,Corpay Inc.,219948106,Financial Services,0.24,true
 TDY,Teledyne Technologies Incorporated,879360105,"Electronic Equipment, Instruments & Components",0.24,true
-TER,Teradyne Inc.,880770102,Semiconductors & Semiconductor Equipment,0.24,true
-CPAY,Corpay Inc.,219948106,Financial Services,0.23,true
+CIEN,Ciena Corporation,171779309,Communications Equipment,0.23,true
+ENTG,Entegris Inc.,29362U104,Semiconductors & Semiconductor Equipment,0.23,true
+OMC,Omnicom Group Inc.,681919106,Media,0.23,true
 ZBRA,Zebra Technologies Corporation,989207105,"Electronic Equipment, Instruments & Components",0.23,true
 ZM,Zoom Communications Inc.,98980L101,Software,0.23,true
 CTSH,Cognizant Technology Solutions Corporation,192446102,IT Services,0.22,true
-OMC,Omnicom Group Inc.,681919106,Media,0.22,true
+TER,Teradyne Inc.,880770102,Semiconductors & Semiconductor Equipment,0.22,true
 TWLO,Twilio Inc.,90138F102,IT Services,0.22,true
-WDAY,Workday Inc.,98138H101,Software,0.21,true
+WDAY,Workday Inc.,98138H101,Software,0.22,true
 MSFT,Microsoft Corporation,594918104,Software,4.81,false
 GOOGL,Alphabet Inc.,02079K305,Interactive Media & Services,4.35,false
 QCOM,QUALCOMM Incorporated,747525103,Semiconductors & Semiconductor Equipment,3.01,false
-ADI,Analog Devices Inc.,032654105,Semiconductors & Semiconductor Equipment,2.95,false
+ADI,Analog Devices Inc.,032654105,Semiconductors & Semiconductor Equipment,2.90,false
 TMUS,T-Mobile US Inc.,872590104,Wireless Telecommunication Services,2.84,false
 CRM,Salesforce Inc.,79466L302,Software,2.63,false
 ORCL,Oracle Corporation,68389X105,Software,2.48,false
